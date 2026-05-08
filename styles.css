@@ -1,0 +1,131 @@
+/* =====================
+   GENERAL PAGE SETUP
+   ===================== */
+
+/* This resets default browser spacing so everything looks consistent */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Overall page styling */
+body {
+  background-color: #f9f5f0;
+  font-family: 'Georgia', serif;
+  color: #2c2c2c;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* =====================
+   HEADER
+   ===================== */
+
+header {
+  text-align: center;
+  padding: 2rem 1rem 1rem;
+}
+
+header h1 {
+  font-size: 2rem;
+  letter-spacing: 1px;
+  margin-bottom: 0.5rem;
+}
+
+header p {
+  font-size: 0.95rem;
+  color: #888;
+}
+
+/* =====================
+   MAIN LAYOUT
+   ===================== */
+
+main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  padding: 2rem 1rem;
+}
+
+/* =====================
+   FACE STAGE
+   This is the most important part —
+   all face part images stack on top
+   of each other using position: absolute
+   ===================== */
+
+#face-stage {
+  /* This sets the size of the face canvas */
+  width: 400px;
+  height: 400px;
+  /* position: relative lets child images use position: absolute */
+  position: relative;
+  /* Just a light background so you can see the stage area */
+  background-color: #fff;
+  border-radius: 16px;
+  border: 1px solid #e0ddd8;
+}
+
+/* Every face part image sits perfectly on top of each other */
+#face-stage img {
+  /* Takes it out of normal flow so images overlap */
+  position: absolute;
+  /* Pins each image to the top-left corner */
+  top: 0;
+  left: 0;
+  /* Makes every image fill the full stage */
+  width: 100%;
+  height: 100%;
+  /* This preserves transparency in your PNG files */
+  object-fit: contain;
+}
+
+/* =====================
+   BUTTONS
+   ===================== */
+
+#controls {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  max-width: 500px;
+}
+
+button {
+  background-color: #fff;
+  border: 1.5px solid #d0cdc8;
+  border-radius: 999px;
+  padding: 10px 20px;
+  font-size: 0.9rem;
+  font-family: 'Georgia', serif;
+  color: #2c2c2c;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  background-color: #2c2c2c;
+  color: #fff;
+  border-color: #2c2c2c;
+}
+
+/* Special styling for the "Randomize all" button */
+#btn-all {
+  background-color: #2c2c2c;
+  color: #fff;
+  border-color: #2c2c2c;
+  font-size: 1rem;
+  padding: 12px 28px;
+  width: 100%;
+}
+
+#btn-all:hover {
+  background-color: #555;
+  border-color: #555;
+}

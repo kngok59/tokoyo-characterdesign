@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <!-- This tells the browser what kind of file this is -->
+  <meta charset="UTF-8">
+  <!-- This makes it look good on mobile screens too -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- This is the tab title in your browser -->
+  <title>Tokoyo Character Design</title>
+  <!-- This links your CSS file so the page knows to use your styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- HEADER: the title at the top of the page -->
+  <header>
+    <h1>Tokoyo Character Design</h1>
+    <p>Mix and match face parts to create your character</p>
+  </header>
+
+  <!-- MAIN: everything the user interacts with -->
+  <main>
+
+    <!-- THE FACE STAGE: this is where face parts will stack on top of each other -->
+    <div id="face-stage">
+      <!-- Each face part is an image. 
+           We use "layers" stacked on top of each other.
+           The images don't exist yet - we'll add them when you finish drawing! -->
+      <img id="layer-ears"       src="" alt="ears">
+      <img id="layer-face"       src="" alt="face shape">
+      <img id="layer-eyebrows"   src="" alt="eyebrows">
+      <img id="layer-eyes"       src="" alt="eyes">
+      <img id="layer-nose"       src="" alt="nose">
+      <img id="layer-mouth"      src="" alt="mouth">
+      <img id="layer-hair"       src="" alt="hair">
+    </div>
+
+    <!-- BUTTONS: one button per face part -->
+    <div id="controls">
+      <button onclick="randomizePart('ears')">🎲 Ears</button>
+      <button onclick="randomizePart('face')">🎲 Face shape</button>
+      <button onclick="randomizePart('eyebrows')">🎲 Eyebrows</button>
+      <button onclick="randomizePart('eyes')">🎲 Eyes</button>
+      <button onclick="randomizePart('nose')">🎲 Nose</button>
+      <button onclick="randomizePart('mouth')">🎲 Mouth</button>
+      <button onclick="randomizePart('hair')">🎲 Hair</button>
+      <!-- This button randomizes everything at once -->
+      <button id="btn-all" onclick="randomizeAll()">✨ Randomize all!</button>
+    </div>
+
+  </main>
+
+  <!-- This links your JavaScript file — always at the bottom of body -->
+  <script src="script.js"></script>
+
+</body>
+</html>
