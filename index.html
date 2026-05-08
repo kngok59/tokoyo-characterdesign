@@ -9,16 +9,27 @@
   <!-- This is the tab title in your browser -->
   <title>Tokoyo Character Design</title>
   <!-- This links your CSS file so the page knows to use your styles -->
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
 
-  <!-- HEADER: the title at the top of the page -->
   <header>
-    <h1>Tokoyo Character Design</h1>
-    <p>Mix and match face parts to create your character</p>
+    <h1>Tokoyo</h1>
+    <!--banner-->
+    <picture>
+
+    </picture>
   </header>
+
+  <!-- NAVIGATION BAR -->
+<nav id="navbar">
+  <ul>
+    <li><a href="#home" class="active">HEAD</a></li>
+    <li><a href="#body">BODY</a></li>
+    <li><a href="#contact">MORE</a></li>
+  </ul>
+</nav>
 
   <!-- MAIN: everything the user interacts with -->
   <main>
@@ -37,18 +48,68 @@
       <img id="layer-hair"       src="" alt="hair">
     </div>
 
-    <!-- BUTTONS: one button per face part -->
-    <div id="controls">
-      <button onclick="randomizePart('ears')">🎲 Ears</button>
-      <button onclick="randomizePart('face')">🎲 Face shape</button>
-      <button onclick="randomizePart('eyebrows')">🎲 Eyebrows</button>
-      <button onclick="randomizePart('eyes')">🎲 Eyes</button>
-      <button onclick="randomizePart('nose')">🎲 Nose</button>
-      <button onclick="randomizePart('mouth')">🎲 Mouth</button>
-      <button onclick="randomizePart('hair')">🎲 Hair</button>
-      <!-- This button randomizes everything at once -->
-      <button id="btn-all" onclick="randomizeAll()">✨ Randomize all!</button>
+   <!-- CONTROLS: horizontal sliders for each face part -->
+<div id="controls">
+
+  <div class="slider-row">
+    <span class="slider-label">EARS</span>
+    <div class="slider-track" data-part="ears">
+      <div class="slider-handle"></div>
     </div>
+    <span class="slider-count" id="count-ears">1/1</span>
+  </div>
+
+  <div class="slider-row">
+    <span class="slider-label">FACE</span>
+    <div class="slider-track" data-part="face">
+      <div class="slider-handle"></div>
+    </div>
+    <span class="slider-count" id="count-face">1/1</span>
+  </div>
+
+  <div class="slider-row">
+    <span class="slider-label">BROW</span>
+    <div class="slider-track" data-part="eyebrows">
+      <div class="slider-handle"></div>
+    </div>
+    <span class="slider-count" id="count-eyebrows">1/1</span>
+  </div>
+
+  <div class="slider-row">
+    <span class="slider-label">EYES</span>
+    <div class="slider-track" data-part="eyes">
+      <div class="slider-handle"></div>
+    </div>
+    <span class="slider-count" id="count-eyes">1/1</span>
+  </div>
+
+  <div class="slider-row">
+    <span class="slider-label">NOSE</span>
+    <div class="slider-track" data-part="nose">
+      <div class="slider-handle"></div>
+    </div>
+    <span class="slider-count" id="count-nose">1/1</span>
+  </div>
+
+  <div class="slider-row">
+    <span class="slider-label">MOUTH</span>
+    <div class="slider-track" data-part="mouth">
+      <div class="slider-handle"></div>
+    </div>
+    <span class="slider-count" id="count-mouth">1/1</span>
+  </div>
+
+  <div class="slider-row">
+    <span class="slider-label">HAIR</span>
+    <div class="slider-track" data-part="hair">
+      <div class="slider-handle"></div>
+    </div>
+    <span class="slider-count" id="count-hair">1/1</span>
+  </div>
+
+  <!-- Randomize all button -->
+  <button id="btn-all" onclick="randomizeAll()">✨ Randomize all</button>
+</div>
 
   </main>
 
