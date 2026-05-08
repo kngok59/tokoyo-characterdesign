@@ -12,7 +12,8 @@ const parts = {
   eyes:     { total: 3, current: 0 },
   nose:     { total: 3, current: 0 },
   mouth:    { total: 3, current: 0 },
-  hair:     { total: 3, current: 0 },
+  'hair-back':  { total: 3, current: 0 },
+  'hair-front': {total: 3, current: 0},
 };
 
 // =====================

@@ -2,13 +2,9 @@
 <html lang="en">
 
 <head>
-  <!-- This tells the browser what kind of file this is -->
   <meta charset="UTF-8">
-  <!-- This makes it look good on mobile screens too -->
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <!-- This is the tab title in your browser -->
   <title>Tokoyo Character Design</title>
-  <!-- This links your CSS file so the page knows to use your styles -->
   <link rel="stylesheet" href="styles.css">
 </head>
 
@@ -22,7 +18,6 @@
     </picture>
   </header>
 
-  <!-- NAVIGATION BAR -->
 <nav id="navbar">
   <ul>
     <li><a href="#home" class="active">HEAD</a></li>
@@ -31,36 +26,26 @@
   </ul>
 </nav>
 
-  <!-- MAIN: everything the user interacts with -->
   <main>
 
-    <!-- THE FACE STAGE: this is where face parts will stack on top of each other -->
+    <!-- FACE CONSTRUCTION -->
     <div id="face-stage">
-      <!-- Each face part is an image. 
-           We use "layers" stacked on top of each other.
-           The images don't exist yet - we'll add them when you finish drawing! -->
       <img id="layer-ears"       src="" alt="ears">
+      <img id="layer-hair-back"  src="" alt="hair back">
       <img id="layer-face"       src="" alt="face shape">
       <img id="layer-eyebrows"   src="" alt="eyebrows">
       <img id="layer-eyes"       src="" alt="eyes">
       <img id="layer-nose"       src="" alt="nose">
       <img id="layer-mouth"      src="" alt="mouth">
-      <img id="layer-hair"       src="" alt="hair">
+      <img id="layer-hair-front"       src="" alt="hair front">
     </div>
 
-   <!-- CONTROLS: horizontal sliders for each face part -->
+   <!-- CONTROLS -->
 <div id="controls">
 
   <div class="slider-row">
-    <span class="slider-label">EARS</span>
-    <div class="slider-track" data-part="ears">
-      <div class="slider-handle"></div>
-    </div>
-    <span class="slider-count" id="count-ears">1/1</span>
-  </div>
-
-  <div class="slider-row">
-    <span class="slider-label">FACE</span>
+    <span class="slider-label">FACE SHAPE</span>
+    <input type="color" class="color-pick" id="color-face" value="#1a1a1a" title="Face color">
     <div class="slider-track" data-part="face">
       <div class="slider-handle"></div>
     </div>
@@ -68,15 +53,8 @@
   </div>
 
   <div class="slider-row">
-    <span class="slider-label">BROW</span>
-    <div class="slider-track" data-part="eyebrows">
-      <div class="slider-handle"></div>
-    </div>
-    <span class="slider-count" id="count-eyebrows">1/1</span>
-  </div>
-
-  <div class="slider-row">
     <span class="slider-label">EYES</span>
+    <input type="color" class="color-pick" id="color-eyes" value="#1a1a1a" title="Eyes color">
     <div class="slider-track" data-part="eyes">
       <div class="slider-handle"></div>
     </div>
@@ -84,15 +62,26 @@
   </div>
 
   <div class="slider-row">
+    <span class="slider-label">EYE BROWS</span>
+    <input type="color" class="color-pick" id="color-eyebrows" value="#1a1a1a" title="Eyebrows color">    
+    <div class="slider-track" data-part="eyebrows">
+      <div class="slider-handle"></div>
+    </div>
+    <span class="slider-count" id="count-eyebrows">1/1</span>
+  </div>  
+
+  <div class="slider-row">
     <span class="slider-label">NOSE</span>
-    <div class="slider-track" data-part="nose">
+    <input type="color" class="color-pick" id="color-nose" value="#1a1a1a" title="Nose color">   
+    <div class="slider-track" data-part="nose">        
       <div class="slider-handle"></div>
     </div>
     <span class="slider-count" id="count-nose">1/1</span>
   </div>
 
   <div class="slider-row">
-    <span class="slider-label">MOUTH</span>
+    <span class="slider-label">LIPSS</span>
+    <input type="color" class="color-pick" id="color-mouth" value="#1a1a1a" title="Mouth color">
     <div class="slider-track" data-part="mouth">
       <div class="slider-handle"></div>
     </div>
@@ -100,12 +89,31 @@
   </div>
 
   <div class="slider-row">
-    <span class="slider-label">HAIR</span>
-    <div class="slider-track" data-part="hair">
+    <span class="slider-label">EARS</span>
+    <input type="color" class="color-pick" id="color-ears" value="#1a1a1a" title="Ears color">
+    <div class="slider-track" data-part="ears">
       <div class="slider-handle"></div>
     </div>
-    <span class="slider-count" id="count-hair">1/1</span>
+    <span class="slider-count" id="count-ears">1/1</span>
   </div>
+
+<div class="slider-row">
+  <span class="slider-label">BACK HAIR</span>
+  <input type="color" class="color-pick" id="color-hair-back" value="#1a1a1a" title="Hair back color">
+  <div class="slider-track" data-part="hair-back">
+    <div class="slider-handle"></div>
+  </div>
+  <span class="slider-count" id="count-hair-back">1/1</span>
+</div>
+
+<div class="slider-row">
+  <span class="slider-label">FRONT HAIR</span>
+  <input type="color" class="color-pick" id="color-hair-front" value="#1a1a1a" title="Hair front color">
+  <div class="slider-track" data-part="hair-front">
+    <div class="slider-handle"></div>
+  </div>
+  <span class="slider-count" id="count-hair-front">1/1</span>
+</div>
 
   <!-- Randomize all button -->
   <button id="btn-all" onclick="randomizeAll()">✨ Randomize all</button>
