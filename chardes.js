@@ -1,4 +1,25 @@
 // =====================
+// NAVIGATION
+// =====================
+
+function setActiveNav() {
+  const currentPage = window.location.pathname.split('/').pop() || 'chardes.html';
+  document.querySelectorAll('#navbar a').forEach(link => {
+    link.classList.remove('active');
+    if (link.getAttribute('href') === currentPage) {
+      link.classList.add('active');
+    }
+  });
+}
+
+fetch('nav.html')
+  .then(res => res.text())
+  .then(html => {
+    document.getElementById('nav-placeholder').innerHTML = html;
+    setActiveNav();
+  });
+
+// =====================
 // FACE PARTS DATA
 // This is where you'll add your image filenames
 // once your Procreate drawings are ready.
@@ -135,3 +156,4 @@ function moveHandle(clientX, track, part) {
 // KICK EVERYTHING OFF
 // =====================
 initSliders();
+

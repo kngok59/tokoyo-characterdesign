@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Comic — Tokoyo Character Design</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <header>
+    <h1>Tokoyo</h1>
+  </header>
+
+  <div id="nav-placeholder"></div>
+
+  <div class="comic-wrapper">
+    <div class="book" id="book">
+
+      <div class="book-half book-left" id="page-left">
+        <img id="img-left" src="" alt="left page">
+      </div>
+
+      <div class="book-spine"></div>
+
+      <div class="book-half book-right" id="page-right">
+        <img id="img-right" src="" alt="right page">
+      </div>
+
+      <div class="click-zone click-zone-left"  onclick="turnBackward()"></div>
+      <div class="click-zone click-zone-right" onclick="turnForward()"></div>
+
+      <div class="page-flip" id="page-flip">
+        <div class="front"><img id="flip-front" src="" alt=""></div>
+        <div class="back"><img id="flip-back"  src="" alt=""></div>
+      </div>
+
+    </div>
+
+    <div class="page-counter" id="page-counter">Page 1</div>
+    <button id="btn-fullscreen" onclick="toggleFullscreen()">⛶ Reading mode</button>
+    
+  </div>
+
+  <script src="comic.js"></script>
+
+</body>
+</html>
